@@ -1,0 +1,101 @@
+{
+  "rules_version": "1.0.0",
+  "description": "Field applicability and provenance-aware quality rules for OpenDatasets Phase 6 scientific baseline.",
+  "applicability_states": [
+    "present",
+    "declared_unknown",
+    "unavailable_from_source",
+    "not_applicable",
+    "missing_needs_review"
+  ],
+  "declared_unknown_tokens": [
+    "unknown",
+    "unspecified",
+    "tbd",
+    "pending",
+    "unclear",
+    "n/a",
+    "na",
+    "none"
+  ],
+  "unavailable_from_source_tokens": [
+    "unavailable_from_source",
+    "not_disclosed_by_source",
+    "source_omitted"
+  ],
+  "language_rules": {
+    "identifier_standards": [
+      "ISO 639-1",
+      "ISO 639-3",
+      "BCP 47"
+    ],
+    "identifier_regex": "^(?:[a-z]{2,3})(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?(?:-[a-zA-Z0-9]{5,8})*$|^multilingual$",
+    "applicable_tasks_and_characteristics": [
+      "nlp",
+      "text",
+      "ocr",
+      "document-understanding",
+      "document-ai",
+      "sign-language",
+      "speech",
+      "asr",
+      "tts",
+      "translation",
+      "multilingual",
+      "question-answering",
+      "summarization",
+      "sentiment-analysis",
+      "named-entity-recognition",
+      "text-classification",
+      "language-modeling",
+      "vqa",
+      "image-captioning"
+    ],
+    "non_linguistic_modalities": [
+      "tabular",
+      "time-series",
+      "graph",
+      "point-cloud",
+      "3d",
+      "molecular",
+      "genomics",
+      "sensor",
+      "radar",
+      "lidar"
+    ]
+  },
+  "field_rules": {
+    "language": {
+      "required_when": "dataset_involves_linguistic_content",
+      "infer_unavailable_if_missing": false
+    },
+    "geographic_coverage": {
+      "required_when": "dataset_is_geospatial_or_region_specific",
+      "infer_unavailable_if_missing": false
+    },
+    "license": {
+      "required_always": true,
+      "infer_unavailable_if_missing": false
+    },
+    "commercial_use": {
+      "required_always": true,
+      "infer_unavailable_if_missing": false
+    },
+    "citation": {
+      "required_always": true,
+      "infer_unavailable_if_missing": false
+    },
+    "doi": {
+      "required_when": "dataset_has_published_paper_or_archive_doi",
+      "infer_unavailable_if_missing": false
+    },
+    "sample_count": {
+      "required_always": true,
+      "infer_unavailable_if_missing": false
+    },
+    "splits": {
+      "required_when": "dataset_is_benchmark_or_supervised",
+      "infer_unavailable_if_missing": false
+    }
+  }
+}

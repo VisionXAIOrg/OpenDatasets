@@ -1,0 +1,199 @@
+{
+  "applicability_summary": {
+    "commercial_use": {
+      "declared_unknown": 161,
+      "missing_needs_review": 0,
+      "not_applicable": 0,
+      "present": 839,
+      "unavailable_from_source": 0
+    },
+    "doi": {
+      "declared_unknown": 0,
+      "missing_needs_review": 992,
+      "not_applicable": 8,
+      "present": 0,
+      "unavailable_from_source": 0
+    },
+    "geographic_coverage": {
+      "declared_unknown": 0,
+      "missing_needs_review": 103,
+      "not_applicable": 750,
+      "present": 147,
+      "unavailable_from_source": 0
+    },
+    "language": {
+      "declared_unknown": 0,
+      "missing_needs_review": 130,
+      "not_applicable": 636,
+      "present": 234,
+      "unavailable_from_source": 0
+    },
+    "license": {
+      "declared_unknown": 0,
+      "missing_needs_review": 0,
+      "not_applicable": 0,
+      "present": 1000,
+      "unavailable_from_source": 0
+    },
+    "sample_count": {
+      "declared_unknown": 0,
+      "missing_needs_review": 1000,
+      "not_applicable": 0,
+      "present": 0,
+      "unavailable_from_source": 0
+    },
+    "splits": {
+      "declared_unknown": 0,
+      "missing_needs_review": 1000,
+      "not_applicable": 0,
+      "present": 0,
+      "unavailable_from_source": 0
+    }
+  },
+  "metrics": {
+    "average_metadata_completeness_pct": 78.9338,
+    "commercial_use_unknown": 161,
+    "confirmed_duplicates": 0,
+    "distinct_verification_dates_count": 25,
+    "distinct_verifier_identities_count": 9,
+    "licensing": {
+      "access_requirements": {
+        "credentialed_or_dua": 32,
+        "gated_other": 10,
+        "open": 934,
+        "registration_required": 24
+      },
+      "commercial_use_breakdown": {
+        "allowed": 582,
+        "forbidden": 257,
+        "unknown": 161
+      },
+      "custom_permissive_non_commercial_count": 0,
+      "proprietary_count": 5,
+      "status_breakdown": {
+        "custom_permissive": 151,
+        "proprietary": 5,
+        "public_domain": 48,
+        "unknown": 56,
+        "unspecified_by_source": 41,
+        "verified_non_commercial": 207,
+        "verified_open": 492
+      },
+      "unknown_license_count": 56,
+      "unspecified_by_source_count": 41
+    },
+    "records_with_citations": 992,
+    "records_with_doi": 841,
+    "research_readiness": {
+      "dimension_distributions": {
+        "access_clarity": {
+          "Ambiguous": 10,
+          "Explicit_Gated": 56,
+          "Explicit_Open": 934
+        },
+        "citation_completeness": {
+          "Authoritative_Non_Academic": 6,
+          "High": 605,
+          "Medium": 387,
+          "Missing": 2
+        },
+        "dataset_scale_documentation": {
+          "High": 674,
+          "Low": 47,
+          "Medium": 279
+        },
+        "license_clarity": {
+          "High": 745,
+          "Low": 97,
+          "Medium": 158
+        },
+        "source_traceability": {
+          "High": 960,
+          "Medium": 40
+        },
+        "task_and_modality_clarity": {
+          "High": 1000
+        }
+      },
+      "tier_distribution": {
+        "Documented with Caveats": 224,
+        "Needs Information Review": 106,
+        "Ready for Evaluation": 670
+      }
+    },
+    "semantic_duplicate_candidate_pairs": 142,
+    "total_dataset_records": 1000,
+    "total_url_references": 6129,
+    "unique_monitored_source_urls": 2976,
+    "verification_status": {
+      "provisional": 24,
+      "verified": 976
+    }
+  },
+  "provenance_registry": {
+    "distinct_verification_dates": [
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-05",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-12",
+      "2026-11-14",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "distinct_verifier_identities": [
+      "OpenDatasets Core Team",
+      "OpenDatasets Curation Team",
+      "OpenDatasets Curatorial Team",
+      "OpenDatasets Data Curation Team",
+      "OpenDatasets Editorial Review",
+      "OpenDatasets Maintainers",
+      "VisionX25 Curation Team",
+      "VisionX25 Maintainers",
+      "VisionX25 source metadata audit"
+    ],
+    "note": "Registry-first preservation of historical verifier identities and dates; structural validation is distinct from scientific source verification."
+  },
+  "reproducibility": {
+    "applicability_rules_digest": "d53867983f3a1bca6ae5b0d6486a33db0b6a167a2140a67b97e7414d7d34142f",
+    "applicability_rules_version": "1.0.0",
+    "audit_methodology_version": "1.0.0",
+    "baseline_format_version": "1.0.0",
+    "dataset_catalog_digest": "a6dbde8e2c77f3d62d050a2313157a41baf824c9c30be3597364b59f9d0966d9",
+    "record_count": 1000,
+    "source_commit_sha": "9cac146e9dffc1eb79c00b4618b9631e83d40433"
+  },
+  "review_queue_summary": {
+    "by_issue_type": {
+      "applicability_missing_field": 130,
+      "citation_review": 8,
+      "commercial_use_review": 161,
+      "license_review": 97,
+      "provisional_verification": 24,
+      "semantic_duplicate_candidate": 142
+    },
+    "by_priority": {
+      "high": 97,
+      "low": 142,
+      "medium": 323
+    },
+    "total_findings": 562
+  }
+}
