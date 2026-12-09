@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_run_at": "2026-12-08T15:48:00Z",
-  "cursor_index": 45,
+  "last_run_at": "2026-12-09T18:15:26Z",
+  "cursor_index": 60,
   "total_targets": 74,
   "records": {
     "3d-adam::huggingface::pmchard/3D-ADAM": {
@@ -732,6 +732,285 @@
         "title": "sumo43/mobile-aloha",
         "license": "mit",
         "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "mp-docvqa::huggingface::rubentito/mp-docvqa": {
+      "dataset_id": "mp-docvqa",
+      "provider": "huggingface",
+      "provider_id": "rubentito/mp-docvqa",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "71b580bef5684dc1669270f64e37e8f9ea826df2",
+        "last_modified": "2023-02-27T16:09:10.000Z",
+        "title": "MP-DocVQA (Multipage Document Visual Question Answering)",
+        "license": "mit",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "musdb18::zenodo::1117372": {
+      "dataset_id": "musdb18",
+      "provider": "zenodo",
+      "provider_id": "1117372",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-NC-SA-4.0', remote='other-nc'"
+      ],
+      "snapshot": {
+        "revision": "1.0.0",
+        "last_modified": "2022-04-04T07:19:37.328566+00:00",
+        "title": "MUSDB18 - a corpus for music separation",
+        "license": "other-nc",
+        "doi": "10.5281/zenodo.1117372",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "naamapadam::huggingface::ai4bharat/naamapadam": {
+      "dataset_id": "naamapadam",
+      "provider": "huggingface",
+      "provider_id": "ai4bharat/naamapadam",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "9d4f21ac57d11ed4f9ea64854fdc9f5618e61acc",
+        "last_modified": "2023-05-24T17:09:03.000Z",
+        "title": "naamapadam",
+        "license": "cc0-1.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "new-sentence-level-bangla-visual-speech::zenodo::23688182": {
+      "dataset_id": "new-sentence-level-bangla-visual-speech",
+      "provider": "zenodo",
+      "provider_id": "23688182",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-SA-4.0', remote='cc-by-nc-sa-4.0'"
+      ],
+      "snapshot": {
+        "revision": "2026-10-29T19:21:40.980204+00:00",
+        "last_modified": "2026-10-29T19:21:40.980204+00:00",
+        "title": "A New Sentence-Level Bangla Visual Speech Recognition Dataset-Part 2",
+        "license": "cc-by-nc-sa-4.0",
+        "doi": "10.5281/zenodo.23688182",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "nuinsseg::zenodo::10518968": {
+      "dataset_id": "nuinsseg",
+      "provider": "zenodo",
+      "provider_id": "10518968",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.1038/s41597-024-03117-2', remote='10.5281/zenodo.10518968'"
+      ],
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2024-01-17T11:15:19.318551+00:00",
+        "title": "NuInsSeg: A fully annotated dataset for nuclei instance segmentation in H&E-stained histological images",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.10518968",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "nusax-senti::huggingface::indonlp/nusax": {
+      "dataset_id": "nusax-senti",
+      "provider": "huggingface",
+      "provider_id": "indonlp/nusax",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "Upstream access restricted or gated (HTTP 401)."
+      ],
+      "snapshot": null
+    },
+    "open-industry::huggingface::HanzheL/open-industry": {
+      "dataset_id": "open-industry",
+      "provider": "huggingface",
+      "provider_id": "HanzheL/open-industry",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "8f4ae50d33a0771b4c23957565faca16277661d5",
+        "last_modified": "2026-05-20T03:31:11.000Z",
+        "title": "HanzheL/open-industry",
+        "license": "cc-by-nc-nd-4.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "open-web-math::huggingface::open-web-math/open-web-math": {
+      "dataset_id": "open-web-math",
+      "provider": "huggingface",
+      "provider_id": "open-web-math/open-web-math",
+      "last_checked_at": "2026-12-09T18:15:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "fde8ef8de2300f5e778f56261843dab89f230815",
+        "last_modified": "2023-10-17T20:14:00.000Z",
+        "title": "open-web-math/open-web-math",
+        "license": null,
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "openearthmap::zenodo::7223446": {
+      "dataset_id": "openearthmap",
+      "provider": "zenodo",
+      "provider_id": "7223446",
+      "last_checked_at": "2026-12-09T18:15:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.1109/wacv56688.2023.00619', remote='10.5281/zenodo.7223446'"
+      ],
+      "snapshot": {
+        "revision": "2023-01-02T14:37:29.911820+00:00",
+        "last_modified": "2023-01-02T14:37:29.911820+00:00",
+        "title": "OpenEarthMap: A Benchmark Dataset for Global High-Resolution Land Cover Mapping",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.7223446",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "pandaset::huggingface::georghess/pandaset": {
+      "dataset_id": "pandaset",
+      "provider": "huggingface",
+      "provider_id": "georghess/pandaset",
+      "last_checked_at": "2026-12-09T18:15:27Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "e2e123aea3b3132c67f4b395ec6120f63e190271",
+        "last_modified": "2024-04-25T11:09:57.000Z",
+        "title": "PandaSet",
+        "license": "cc-by-4.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "patchcamelyon::zenodo::2546921": {
+      "dataset_id": "patchcamelyon",
+      "provider": "zenodo",
+      "provider_id": "2546921",
+      "last_checked_at": "2026-12-09T18:15:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC0-1.0', remote='mit-license'"
+      ],
+      "snapshot": {
+        "revision": "2020-01-24T19:26:11.225567+00:00",
+        "last_modified": "2020-01-24T19:26:11.225567+00:00",
+        "title": "Rotation Equivariant CNNs for Digital Pathology",
+        "license": "mit-license",
+        "doi": "10.1007/978-3-030-00934-2_24",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "plantexpertvqa::huggingface::SyedNazmusSakib/PlantExpertVQA": {
+      "dataset_id": "plantexpertvqa",
+      "provider": "huggingface",
+      "provider_id": "SyedNazmusSakib/PlantExpertVQA",
+      "last_checked_at": "2026-12-09T18:15:27Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "e21eacc1eff9e1db38966d78d0e8af2f22706313",
+        "last_modified": "2026-06-19T17:50:11.000Z",
+        "title": "PlantExpertVQA",
+        "license": "cc-by-4.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "pubtables-1m::huggingface::bsmock/pubtables-1m": {
+      "dataset_id": "pubtables-1m",
+      "provider": "huggingface",
+      "provider_id": "bsmock/pubtables-1m",
+      "last_checked_at": "2026-12-09T18:15:27Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+        "last_modified": "2023-08-08T16:43:14.000Z",
+        "title": "bsmock/pubtables-1m",
+        "license": "cdla-permissive-2.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "qmugs::zenodo::5122112": {
+      "dataset_id": "qmugs",
+      "provider": "zenodo",
+      "provider_id": "5122112",
+      "last_checked_at": "2026-12-09T18:15:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.1038/s41597-022-01390-7', remote='10.5281/zenodo.5122112'"
+      ],
+      "snapshot": {
+        "revision": "2024-07-18T21:43:47.838405+00:00",
+        "last_modified": "2024-07-18T21:43:47.838405+00:00",
+        "title": "4Q266 3 iv (frag. b) + PAM 43.692 frag. 47 (CD VIII 7-10)",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.5122112",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "ravdess::zenodo::1188976": {
+      "dataset_id": "ravdess",
+      "provider": "zenodo",
+      "provider_id": "1188976",
+      "last_checked_at": "2026-12-09T18:15:28Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-4.0', remote='cc-by-nc-sa-4.0'",
+        "DOI differs: local='10.1371/journal.pone.0196391', remote='10.5281/zenodo.1188976'"
+      ],
+      "snapshot": {
+        "revision": "1.0.0",
+        "last_modified": "2026-06-03T15:36:14.897178+00:00",
+        "title": "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)",
+        "license": "cc-by-nc-sa-4.0",
+        "doi": "10.5281/zenodo.1188976",
         "disabled": false,
         "private": false
       }
