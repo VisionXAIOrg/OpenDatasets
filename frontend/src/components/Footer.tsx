@@ -60,7 +60,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="https://github.com/VisionXAIOrg/OpenDatasets/blob/main/CONTRIBUTING.md"
+                  href="https://github.com/bluematterorg/OpenDatasets/blob/main/CONTRIBUTING.md"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
@@ -70,7 +70,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="https://github.com/VisionXAIOrg/OpenDatasets/issues"
+                  href="https://github.com/bluematterorg/OpenDatasets/issues"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
@@ -89,7 +89,7 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  href="https://github.com/VisionXAIOrg/OpenDatasets"
+                  href="https://github.com/bluematterorg/OpenDatasets"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
@@ -113,12 +113,12 @@ export const Footer: React.FC = () => {
                 <div>
                   Maintained under{' '}
                   <a
-                    href="https://github.com/VisionXAIOrg"
+                    href="https://github.com/bluematterorg"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                   >
-                    VisionXAI
+                    BlueMatter
                   </a>
                 </div>
               </li>
