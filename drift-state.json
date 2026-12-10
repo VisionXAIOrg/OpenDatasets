@@ -1,14 +1,14 @@
 {
   "version": "1.0",
-  "last_run_at": "2026-12-09T18:15:26Z",
-  "cursor_index": 60,
+  "last_run_at": "2026-12-10T20:00:26Z",
+  "cursor_index": 1,
   "total_targets": 74,
   "records": {
     "3d-adam::huggingface::pmchard/3D-ADAM": {
       "dataset_id": "3d-adam",
       "provider": "huggingface",
       "provider_id": "pmchard/3D-ADAM",
-      "last_checked_at": "2026-12-06T13:49:37Z",
+      "last_checked_at": "2026-12-10T20:00:28Z",
       "last_probe_outcome": "inconclusive",
       "last_outcome": "inconclusive",
       "changes": [],
@@ -1011,6 +1011,262 @@
         "title": "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)",
         "license": "cc-by-nc-sa-4.0",
         "doi": "10.5281/zenodo.1188976",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "real-iad::huggingface::Real-IAD/Real-IAD": {
+      "dataset_id": "real-iad",
+      "provider": "huggingface",
+      "provider_id": "Real-IAD/Real-IAD",
+      "last_checked_at": "2026-12-10T20:00:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "6713deac4c5fb286c2139b2d674258a25af5ddde",
+        "last_modified": "2025-10-24T08:19:16.000Z",
+        "title": "Real-IAD",
+        "license": "cc-by-nc-sa-4.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "robomind::huggingface::x-humanoid-robomind/RoboMIND": {
+      "dataset_id": "robomind",
+      "provider": "huggingface",
+      "provider_id": "x-humanoid-robomind/RoboMIND",
+      "last_checked_at": "2026-12-10T20:00:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "e7ffe31d1fe983a42c3d7b79d192f554fc05b86e",
+        "last_modified": "2026-04-14T08:07:26.000Z",
+        "title": "x-humanoid-robomind/RoboMIND",
+        "license": "apache-2.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "rvl-cdip::huggingface::aharley/rvl_cdip": {
+      "dataset_id": "rvl-cdip",
+      "provider": "huggingface",
+      "provider_id": "aharley/rvl_cdip",
+      "last_checked_at": "2026-12-10T20:00:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "03f14a4ad0a32413eff51ca10f9f511545f2bd5b",
+        "last_modified": "2024-09-10T13:49:12.000Z",
+        "title": "RVL-CDIP",
+        "license": "other",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "samsum::huggingface::samsum": {
+      "dataset_id": "samsum",
+      "provider": "huggingface",
+      "provider_id": "samsum",
+      "last_checked_at": "2026-12-10T20:00:26Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "Upstream access restricted or gated (HTTP 401)."
+      ],
+      "snapshot": null
+    },
+    "sonyc-ust::zenodo::3966543": {
+      "dataset_id": "sonyc-ust",
+      "provider": "zenodo",
+      "provider_id": "3966543",
+      "last_checked_at": "2026-12-10T20:00:26Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "2.3.0",
+        "last_modified": "2020-09-14T12:59:30.966720+00:00",
+        "title": "SONYC Urban Sound Tagging (SONYC-UST): a multilabel dataset from an urban acoustic sensor network",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.3966543",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "tau-urban-acoustic-scenes-2020::zenodo::3819968": {
+      "dataset_id": "tau-urban-acoustic-scenes-2020",
+      "provider": "zenodo",
+      "provider_id": "3819968",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-4.0', remote='other-nc'"
+      ],
+      "snapshot": {
+        "revision": "2020-05-13T20:20:42.112669+00:00",
+        "last_modified": "2020-05-13T20:20:42.112669+00:00",
+        "title": "TAU Urban Acoustic Scenes 2020 Mobile, Development dataset",
+        "license": "other-nc",
+        "doi": "10.5281/zenodo.3819968",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "totalsegmentator-ct::zenodo::6802614": {
+      "dataset_id": "totalsegmentator-ct",
+      "provider": "zenodo",
+      "provider_id": "6802614",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.1148/ryai.230024', remote='10.5281/zenodo.6802614'"
+      ],
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2023-10-03T13:29:52.209806+00:00",
+        "title": "Dataset with segmentations of 104 important anatomical structures in 1204 CT images",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.6802614",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "ultrachat-200k::huggingface::HuggingFaceH4/ultrachat_200k": {
+      "dataset_id": "ultrachat-200k",
+      "provider": "huggingface",
+      "provider_id": "HuggingFaceH4/ultrachat_200k",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+        "last_modified": "2024-10-16T11:52:27.000Z",
+        "title": "UltraChat 200k",
+        "license": "mit",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "wavcaps::huggingface::cvssp/WavCaps": {
+      "dataset_id": "wavcaps",
+      "provider": "huggingface",
+      "provider_id": "cvssp/WavCaps",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "0930ec11ded28fa0eaa910fde2f6fc3538acbeac",
+        "last_modified": "2023-07-06T13:28:10.000Z",
+        "title": "cvssp/WavCaps",
+        "license": "cc-by-4.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "we3ds::zenodo::7457983": {
+      "dataset_id": "we3ds",
+      "provider": "zenodo",
+      "provider_id": "7457983",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.3390/s23052821', remote='10.5281/zenodo.7457983'"
+      ],
+      "snapshot": {
+        "revision": "2023-03-10T14:31:00.087816+00:00",
+        "last_modified": "2023-03-10T14:31:00.087816+00:00",
+        "title": "WE3DS: An RGB-D image dataset for semantic segmentation in agriculture",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.7457983",
+        "disabled": false,
+        "private": false
+      }
+    },
+    "wikilingua::huggingface::GEM/wiki_lingua": {
+      "dataset_id": "wikilingua",
+      "provider": "huggingface",
+      "provider_id": "GEM/wiki_lingua",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "af5d0f00b59a6933165c97b384f50d8b563c314d",
+        "last_modified": "2023-02-16T09:23:29.000Z",
+        "title": "wiki_lingua",
+        "license": "cc-by-nc-sa-3.0",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "wikitext-103::huggingface::Salesforce/wikitext": {
+      "dataset_id": "wikitext-103",
+      "provider": "huggingface",
+      "provider_id": "Salesforce/wikitext",
+      "last_checked_at": "2026-12-10T20:00:27Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-SA-3.0', remote='cc-by-sa-3.0, gfdl'"
+      ],
+      "snapshot": {
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "last_modified": "2024-01-04T16:49:18.000Z",
+        "title": "WikiText",
+        "license": "cc-by-sa-3.0, gfdl",
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "winoground::huggingface::facebook/winoground": {
+      "dataset_id": "winoground",
+      "provider": "huggingface",
+      "provider_id": "facebook/winoground",
+      "last_checked_at": "2026-12-10T20:00:28Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
+      "changes": [],
+      "snapshot": {
+        "revision": "b400e173549071916ad1b3d449293bc8d8b4b763",
+        "last_modified": "2024-10-22T16:34:52.000Z",
+        "title": "Winoground",
+        "license": null,
+        "doi": null,
+        "disabled": false,
+        "private": false
+      }
+    },
+    "worldcereal-reference-data::zenodo::18769612": {
+      "dataset_id": "worldcereal-reference-data",
+      "provider": "zenodo",
+      "provider_id": "18769612",
+      "last_checked_at": "2026-12-10T20:00:28Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.5194/essd-15-5491-2023', remote='10.5281/zenodo.18769612'"
+      ],
+      "snapshot": {
+        "revision": "1.1.0",
+        "last_modified": "2026-02-26T08:09:11.163972+00:00",
+        "title": "WorldCereal harmonized reference datasets - extended and updated",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.18769612",
         "disabled": false,
         "private": false
       }
