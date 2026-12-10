@@ -9,9 +9,9 @@
     },
     "doi": {
       "declared_unknown": 0,
-      "missing_needs_review": 992,
+      "missing_needs_review": 151,
       "not_applicable": 8,
-      "present": 0,
+      "present": 841,
       "unavailable_from_source": 0
     },
     "geographic_coverage": {
@@ -36,17 +36,17 @@
       "unavailable_from_source": 0
     },
     "sample_count": {
-      "declared_unknown": 0,
-      "missing_needs_review": 1000,
+      "declared_unknown": 40,
+      "missing_needs_review": 44,
       "not_applicable": 0,
-      "present": 0,
+      "present": 916,
       "unavailable_from_source": 0
     },
     "splits": {
       "declared_unknown": 0,
-      "missing_needs_review": 1000,
-      "not_applicable": 0,
-      "present": 0,
+      "missing_needs_review": 586,
+      "not_applicable": 41,
+      "present": 373,
       "unavailable_from_source": 0
     }
   },
@@ -174,11 +174,11 @@
   "reproducibility": {
     "applicability_rules_digest": "d53867983f3a1bca6ae5b0d6486a33db0b6a167a2140a67b97e7414d7d34142f",
     "applicability_rules_version": "1.0.0",
-    "audit_methodology_version": "1.0.0",
-    "baseline_format_version": "1.0.0",
+    "audit_implementation_version": "1.1.0",
+    "baseline_format_version": "1.1.0",
+    "catalog_source_commit_sha": "f06e57124dd35b53b850063b492ce24eaafb693c",
     "dataset_catalog_digest": "a6dbde8e2c77f3d62d050a2313157a41baf824c9c30be3597364b59f9d0966d9",
-    "record_count": 1000,
-    "source_commit_sha": "9cac146e9dffc1eb79c00b4618b9631e83d40433"
+    "record_count": 1000
   },
   "review_queue_summary": {
     "by_issue_type": {
