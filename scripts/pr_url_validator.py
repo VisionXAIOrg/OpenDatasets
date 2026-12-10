@@ -49,7 +49,7 @@ DEFAULT_CONCURRENCY = 4
 DEFAULT_MAX_URLS = 50
 DEFAULT_MAX_TOTAL_REQUESTS = 120
 DEFAULT_MAX_RUNTIME_SECONDS = 60.0
-DEFAULT_USER_AGENT = "OpenDatasets-PreMerge-Validator/1.0 (+https://github.com/VisionX25/OpenDatasets)"
+DEFAULT_USER_AGENT = "OpenDatasets-PreMerge-Validator/1.0 (+https://github.com/bluematterorg/OpenDatasets)"
 
 
 class NetworkBudget:
