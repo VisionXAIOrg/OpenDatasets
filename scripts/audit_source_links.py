@@ -45,7 +45,7 @@ from typing import Any
 
 DEFAULT_USER_AGENT = (
     "Mozilla/5.0 (compatible; OpenDatasets-AuditBot/1.0; "
-    "+https://github.com/VisionX25/OpenDatasets; research-metadata-audit)"
+    "+https://github.com/bluematterorg/OpenDatasets; research-metadata-audit)"
 )
 DEFAULT_TIMEOUT = 10.0
 DEFAULT_CONCURRENCY = 8

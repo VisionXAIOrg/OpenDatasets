@@ -199,7 +199,7 @@ describe('SubmitDatasetPage: Unit & Integration Tests', () => {
 
       // Guidelines & link to CONTRIBUTING.md
       expect(html).toContain('Read full CONTRIBUTING.md guide')
-      expect(html).toContain('https://github.com/VisionXAIOrg/OpenDatasets/blob/main/CONTRIBUTING.md')
+      expect(html).toContain('https://github.com/bluematterorg/OpenDatasets/blob/main/CONTRIBUTING.md')
 
       // Form action buttons
       expect(html).toContain('Continue to GitHub')
@@ -245,7 +245,7 @@ describe('SubmitDatasetPage: Unit & Integration Tests', () => {
 
       const parsedUrl = new URL(result.url)
       expect(parsedUrl.origin).toBe('https://github.com')
-      expect(parsedUrl.pathname).toBe('/VisionXAIOrg/OpenDatasets/issues/new')
+      expect(parsedUrl.pathname).toBe('/bluematterorg/OpenDatasets/issues/new')
 
       // Template & Title preservation
       expect(parsedUrl.searchParams.get('template')).toBe('dataset_suggestion.yml')
